@@ -14,5 +14,7 @@ jobs:
             - name: run linter
               run: echo " Running linter..."
 
+            - name: run build
+              run: echo "Running build..."
               
               
