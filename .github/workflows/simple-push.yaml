@@ -1,4 +1,4 @@
-name: Schdule Demo
+name: Run Every 5 minute
 on:
   schedule:
     - cron: '*/5 * * * *'
