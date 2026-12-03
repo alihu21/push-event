@@ -12,9 +12,9 @@ jobs:
               run: echo "Running tests ..."
         
             - name: run linter
-              run:  " Running linter..."
+              run:  echo "Running linter..."
 
             - name: run build
-              run:  "Running build..."
+              run:  echo "Running build..."
               
         
