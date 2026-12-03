@@ -1,0 +1,15 @@
+name: push event
+
+on: 
+   push:
+
+        branches:
+            - main
+
+jobs:
+    push-event:
+         runs-on: ubuntu-latest
+         steps:
+            - name: run greetings
+              run: echo " Hello, Welcome to the push event session!"
+              
