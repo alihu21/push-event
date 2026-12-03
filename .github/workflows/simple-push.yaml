@@ -11,5 +11,6 @@ jobs:
          runs-on: ubuntu-latest
          steps:
             - name: run greetings
-              run: echo " Hello, Welcome to the push event session!"
-              
+              run: echo " Hello, Welcome to the push event session and we are pushing the code"
+
+
