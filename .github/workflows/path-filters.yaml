@@ -1,0 +1,13 @@
+name: Path Filter
+on:
+    push: 
+        branches:
+            - main
+        paths:
+            - 'src/**'
+jobs:
+    path-filter:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Greetings from Path Filter
+              run: echo "This job runs only when files in he 'src/ directory ard modified."
