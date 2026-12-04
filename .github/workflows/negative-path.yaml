@@ -10,7 +10,7 @@ on:
 
 jobs:
     negative-path-pattern:
-        runs-on: ubunut-latest
+        runs-on: ubuntu-latest
         steps:
             - name: Greetings
               run: echo " welcome to negative path pattern demo"
