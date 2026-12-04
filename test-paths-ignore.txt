@@ -1,1 +1,0 @@
-testing the path ignore out of the scope

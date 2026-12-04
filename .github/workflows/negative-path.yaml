@@ -1,0 +1,16 @@
+name: negative path pattern demo
+
+on:
+    push:
+        branches:
+            - main
+        paths:
+            - 'src/**'
+            - '!src/docs/**'
+
+jobs:
+    negative-path-pattern:
+        runs-on: ubunut-latest
+        steps:
+            - name: Greetings
+              run: echo " welcome to negative path pattern demo"
