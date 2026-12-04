@@ -1,0 +1,13 @@
+name: CI Workflow
+
+on:
+    push:
+        branches:
+            - main
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            - name: build
+              run: echo "Build Application"
