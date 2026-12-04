@@ -10,4 +10,4 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: build
-              run: echo "Build Application"
+              run: echo "Build Application.."

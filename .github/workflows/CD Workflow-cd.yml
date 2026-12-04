@@ -11,4 +11,4 @@ jobs:
     deploy:
         runs-on: ubuntu-latest
         steps:
-            - run: echo "Deploy application"
+            - run: echo "Deploy application..."
