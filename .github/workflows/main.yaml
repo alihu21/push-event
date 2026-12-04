@@ -1,9 +1,8 @@
-name: Run Every 5 minute
+name: Main Workflow
 on:
   schedule:
     - cron: '*/5 * * * *'
 
 jobs:
     call-build:
-        uses:
-            ./.github/workflows/reusable.yml
+        uses: ./.github/workflows/reusable.yml
